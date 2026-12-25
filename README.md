@@ -26,8 +26,8 @@ Developer options > Install via USB**, or install from the Mi file manager.
 
 - **Share sheet**: in YouTube, Instagram, TikTok and the rest tap **Share > DLX download**, then
   **Video**, **MP3** or **Image**. Swipe the sheet down to close it.
-- **Bubble**: turn it on in DLX. Copy a link anywhere, tap the bubble, choose Video, MP3 or Image.
-  Drag it onto the cross to hide it.
+- **Bubble**: turn it on in DLX. **Tap** it to open DLX and your files. **Hold** it to download the link you
+  copied: choose Video, MP3 or Image. Drag it onto the cross to hide it.
 - **Quick Settings**: add the "DLX link" and "DLX bubble" tiles from DLX > Settings.
 - **Pause** any download and resume it later from where it stopped.
 - **Whole playlists**: share a playlist and get every song as MP3, numbered, as one album.
